@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HajoGUI2", "HajoGUI2\HajoGUI2.csproj", "{EA66E25E-4144-40A3-A0FF-43323019AC8E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA66E25E-4144-40A3-A0FF-43323019AC8E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA66E25E-4144-40A3-A0FF-43323019AC8E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA66E25E-4144-40A3-A0FF-43323019AC8E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA66E25E-4144-40A3-A0FF-43323019AC8E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A60739E7-9DB8-4778-8A1C-A222B21F7B25}
+	EndGlobalSection
+EndGlobal
